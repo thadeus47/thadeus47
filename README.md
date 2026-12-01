@@ -12,11 +12,11 @@ I'm a passionate and innovative Full Stack Developer with experience building dy
 
 ### 🧰 Tech Stack
 
-* **Frontend:** React.js, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS
+* **Frontend:**Next.js, React.js, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS
 * **Backend:** Node.js, PHP, Laravel, Express.js, CodeIgniter 4
-* **Database:** MySQL, MongoDB
+* **Database:** MySQL, MongoDB, Postgres
 * **DevOps/Tools:** Git, GitHub, Postman, Netlify, cPanel
-* **Cybersecurity Tools:** Wazuh, MITRE ATT\&CK, TheHarvester, Kali Linux,cisco packet tracer, 
+* **Cybersecurity Tools:** Wazuh, MITRE ATT\&CK, TheHarvester, Kali Linux,cisco packet tracer,metasploit,
 * **Others:**  Figma, RESTful APIs, Slack Webhooks
 
 ---
